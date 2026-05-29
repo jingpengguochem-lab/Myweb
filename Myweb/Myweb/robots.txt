@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+
+Sitemap: https://jingpengguochem-lab.github.io/Myweb/sitemap.xml
+
+#  Crawl-delay for polite crawling
+Crawl-delay: 10
